@@ -1,5 +1,11 @@
 # 変更履歴
 
+## v1.0.2
+
+- 通常表示で、時計本体の上でCtrl＋ホイールを回すと拡縮できます。変更したサイズは時計ごとに保存します。Shift必須の設定ではCtrl＋Shift＋ホイールです。
+
+[v1.0.2 の配布ページ](https://github.com/mezon-web/DesktopWatchR-Releases/releases/tag/v1.0.2)
+
 ## v1.0.1
 
 - 配布ZIPを展開すると、版番号付きのフォルダーに起動ファイルと説明書がまとまります。
