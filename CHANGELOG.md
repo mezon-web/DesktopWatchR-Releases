@@ -1,5 +1,11 @@
 # 変更履歴
 
+## v1.0.3
+
+- 発光管時計 Nixie の数字をガラス管の奥行きの中央に移動し、下の端子も同じ位置に揃えました。
+
+[v1.0.3 の配布ページ](https://github.com/mezon-web/DesktopWatchR-Releases/releases/tag/v1.0.3)
+
 ## v1.0.2
 
 - 通常表示で、時計本体の上でCtrl＋ホイールを回すと拡縮できます。変更したサイズは時計ごとに保存します。Shift必須の設定ではCtrl＋Shift＋ホイールです。
