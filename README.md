@@ -4,15 +4,15 @@ Windowsのデスクトップに、好きな3D時計をひとつ浮かべてお�
 
 ## ダウンロード
 
-**[DesktopWatchR v1.0.3 をダウンロード（Windows x64・ZIP）](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.3/DesktopWatchR-v1.0.3-Windows-x64.zip)**
+**[DesktopWatchR v1.0.4 をダウンロード（Windows x64・ZIP）](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.4/DesktopWatchR-v1.0.4-Windows-x64.zip)**
 
-[SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.3/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
+[SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.4/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
 
-ZIPを展開し、`DesktopWatchR-v1.0.3-Windows-x64` フォルダーの中にある `DesktopWatchR.exe` を起動してください。初回は画面右上にスケルトン機械式時計「Aurel」が現れます。C++とDirect3D 11で動くネイティブアプリで、.NETランタイムのインストールは不要です。時計のモデルと素材を内蔵し、オフラインで使えます。
+ZIPを展開し、`DesktopWatchR-v1.0.4-Windows-x64` フォルダーの中にある `DesktopWatchR.exe` を起動してください。初回は画面右上にスケルトン機械式時計「Aurel」が現れます。C++とDirect3D 11で動くネイティブアプリで、.NETランタイムのインストールは不要です。時計のモデルと素材を内蔵し、オフラインで使えます。
 
 ## 時計を選ぶ
 
-時計本体を右クリックし、「サムネイルから時計を選ぶ…」を開きます。ホイールで一覧をスクロールし、表示したい時計をクリックしてください。キーボードでは矢印キーで選び、Enterで適用、Escで一覧を閉じられます。通知領域の時計アイコンからも同じメニューを開けます。
+時計本体を右クリックし、「時計を選ぶ」を開きます。ホイールで一覧をスクロールし、表示したい時計をクリックしてください。キーボードでは矢印キーで選び、Enterで適用、Escで一覧を閉じられます。通知領域の時計アイコンからも同じメニューを開けます。
 
 ![乗り物・工業デザイン・生きものなどを題材にした30台の実描画](images/Curiosities-30.png)
 
@@ -33,7 +33,7 @@ ZIPを展開し、`DesktopWatchR-v1.0.3-Windows-x64` フォルダーの中にあ
 | やりたいこと | 操作 |
 |---|---|
 | 移動・回転 | 時計本体を左ドラッグで移動、右ドラッグで回転します。初期設定ではShiftキーを使わずに操作できます。 |
-| 時計越しに作業する | 「直接操作に Shift キーを使う」をオンにします。通常は時計をクリックやスクロールが通り抜け、Shiftを押す間だけ時計本体を操作できます。 |
+| 時計越しに作業する | 「Shftキー押下時のみ操作有効」をオンにします。通常は時計をクリックやスクロールが通り抜け、Shiftを押す間だけ時計本体を操作できます。 |
 | 大きさを変える | 時計本体の上で **Ctrl＋ホイール** を回すと、時計ごとにサイズを保存します。Shift必須の設定では **Ctrl＋Shift＋ホイール** です。「配置・サイズ・角度を調整」の中では、ホイールで拡縮、Enterで確定、Escで取り消しができます。 |
 | ゆっくり揺らす | 「時計をゆっくり揺らす」をオンにします。設定した角度を中心に、左右と上下にゆっくり向きが変わります。 |
 | 一時的に隠す・終了する | 「非表示にする」で表示と描画を休止します。通知領域から「表示する」で再表示、「終了」で常駐を終了します。 |
