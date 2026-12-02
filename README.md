@@ -4,13 +4,13 @@ Windowsのデスクトップに、好きな3D時計をひとつ浮かべてお�
 
 ## ダウンロード
 
-**[DesktopWatchR v1.2.3 をダウンロード（Windows x64・ZIP、12.71 MiB）](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.2.3/DesktopWatchR-v1.2.3-Windows-x64.zip)**
+**[DesktopWatchR v1.2.4 をダウンロード（Windows x64・ZIP、12.74 MiB）](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.2.4/DesktopWatchR-v1.2.4-Windows-x64.zip)**
 
-[SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.2.3/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
+[SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.2.4/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
 
-ZIPを展開し、`DesktopWatchR-v1.2.3-Windows-x64` フォルダーの中にある `DesktopWatchR.exe` を起動してください。初回は画面右上にスケルトン機械式時計「Aurel」が現れます。C++とDirect3D 11で動くネイティブアプリで、.NETランタイムのインストールは不要です。時計のモデルと素材を内蔵し、オフラインで使えます。
+ZIPを展開し、`DesktopWatchR-v1.2.4-Windows-x64` フォルダーの中にある `DesktopWatchR.exe` を起動してください。初回は画面右上にスケルトン機械式時計「Aurel」が現れます。C++とDirect3D 11で動くネイティブアプリで、.NETランタイムのインストールは不要です。時計のモデルと素材を内蔵し、オフラインで使えます。
 
-v1.2.3では全100台のモデルを可逆圧縮し、EXEを34.86 MiBから13.56 MiBに縮小しました。更新する場合は通知領域から旧版を終了し、新しいフォルダーのEXEを起動してください。保存した時計と配置を引き継ぎます。
+v1.2.4から、起動したEXEと同じフォルダーに `settings.json` が作成されます。v1.2.3以前からの初回更新時は初期設定で起動します。
 
 ## 時計を選ぶ
 
@@ -45,6 +45,7 @@ v1.2.1では、秒表示付きデジタル時計30台の素材と構造を磨き
 | 移動・回転 | 時計本体を左ドラッグで移動、右ドラッグで回転します。初期設定ではShiftキーを使わずに操作できます。 |
 | 時計越しに作業する | 「Shftキー押下時のみ操作有効」をオンにします。通常は時計をクリックやスクロールが通り抜け、Shiftを押す間だけ時計本体を操作できます。 |
 | 大きさを変える | 時計本体の上で **Ctrl＋ホイール** を回すと、時計ごとにサイズを保存します。Shift必須の設定では **Ctrl＋Shift＋ホイール** です。「配置・サイズ・角度を調整」の中では、ホイールで拡縮、Enterで確定、Escで取り消しができます。 |
+| 配置をリセット | 時計本体か通知領域のメニューで「配置をリセット」を選ぶと、メイン画面右上に戻り、選択中の時計が320 DIPと初期角度に戻ります。配置調整中はEnterで確定、Escで取り消せます。 |
 | ゆっくり揺らす | 「時計をゆっくり揺らす」をオンにします。設定した角度を中心に、左右と上下にゆっくり向きが変わります。 |
 | 一時的に隠す・終了する | 「非表示にする」で表示と描画を休止します。通知領域から「表示する」で再表示、「終了」で常駐を終了します。 |
 
@@ -52,4 +53,4 @@ v1.2.1では、秒表示付きデジタル時計30台の素材と構造を磨き
 
 置き場所は全時計共通で、大きさと角度は時計ごとに保存されます。次の起動時には、選んだ時計と前回の配置が復元されます。
 
-旧名「Atelier Watch」を使っていた方は、旧版を終了してから起動してください。初回起動時に時計の選択・配置・操作設定を引き継ぎます。
+書き込み可能なフォルダーに展開してください。別の場所で同じ設定を使うには、通知領域から時計を終了し、`DesktopWatchR.exe` と `settings.json` を一緒に移します。
