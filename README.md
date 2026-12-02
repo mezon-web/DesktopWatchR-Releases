@@ -1,22 +1,28 @@
 # DesktopWatchR
 
-Windowsのデスクトップに、好きな3D時計をひとつ浮かべておけるアプリです。銀のケース越しに歯車が動く機械式時計、発光管のデジタル時計、車輪や風車で時刻を知らせる時計など、70種類から選べます。時計はほかのウィンドウの手前に表示され、Windowsのローカル時刻に合わせて動きます。
+Windowsのデスクトップに、好きな3D時計をひとつ浮かべておけるアプリです。銀のケース越しに歯車が動く機械式時計、発光管のデジタル時計、車輪や風車で時刻を知らせる時計など、100種類から選べます。時計はほかのウィンドウの手前に表示され、Windowsのローカル時刻に合わせて動きます。
 
 ## ダウンロード
 
-**[DesktopWatchR v1.0.4 をダウンロード（Windows x64・ZIP）](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.4/DesktopWatchR-v1.0.4-Windows-x64.zip)**
+**[DesktopWatchR v1.1.0 をダウンロード（Windows x64・ZIP）](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.1.0/DesktopWatchR-v1.1.0-Windows-x64.zip)**
 
-[SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.4/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
+[SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.1.0/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
 
-ZIPを展開し、`DesktopWatchR-v1.0.4-Windows-x64` フォルダーの中にある `DesktopWatchR.exe` を起動してください。初回は画面右上にスケルトン機械式時計「Aurel」が現れます。C++とDirect3D 11で動くネイティブアプリで、.NETランタイムのインストールは不要です。時計のモデルと素材を内蔵し、オフラインで使えます。
+ZIPを展開し、`DesktopWatchR-v1.1.0-Windows-x64` フォルダーの中にある `DesktopWatchR.exe` を起動してください。初回は画面右上にスケルトン機械式時計「Aurel」が現れます。C++とDirect3D 11で動くネイティブアプリで、.NETランタイムのインストールは不要です。時計のモデルと素材を内蔵し、オフラインで使えます。
 
 ## 時計を選ぶ
 
 時計本体を右クリックし、「時計を選ぶ」を開きます。ホイールで一覧をスクロールし、表示したい時計をクリックしてください。キーボードでは矢印キーで選び、Enterで適用、Escで一覧を閉じられます。通知領域の時計アイコンからも同じメニューを開けます。
 
+v1.1.0で、時・分・秒が数字で読めるデジタル時計を30台追加しました。最後の10台は、時・分を大きく、秒を小さく表示します。液晶目覚まし「Daybreak」は時・分の右下に、木製の「Tambour」は真鍮の丸窓に秒が出ます。
+
+![小さな秒表示のデジタル時計10台](images/Collection-small-seconds.png)
+
+[ほかの秒表示付きデジタル時計20台を見る](images/Digital-Seconds-20.png)
+
 ![乗り物・工業デザイン・生きものなどを題材にした30台の実描画](images/Curiosities-30.png)
 
-新作30台は、サムネイルにマウスを置くと時刻の読み方を表示します。
+乗り物や幾何学の仕掛けをかたどった時計は、サムネイルにマウスを置くと時刻の読み方を表示します。
 
 ## 時計の読み方
 
@@ -26,7 +32,7 @@ ZIPを展開し、`DesktopWatchR-v1.0.4-Windows-x64` フォルダーの中にあ
 | Apiary | 蜂の巣を左から「時の十・一の位、分の十・一の位」と読みます。各列で、光った段の数字を足すとその桁の値になります。足元にも時刻を数字で表示します。 |
 | Cassette | 左のリールに時針、右のリールに分針があります。 |
 
-[全70種類の時計を画像で見る](images/Collection-70.png)
+[全100種類の時計を画像で見る](images/Collection-100.png)
 
 ## デスクトップでの操作
 
