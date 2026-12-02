@@ -1,17 +1,30 @@
-# DesktopWatchR v1.0.0
+# DesktopWatchR v1.0.1
 
-Windows x64向けの初公開版です。デスクトップに表示する3D時計を、70種類のサムネイルから選べます。機械式時計や発光管に加えて、車の前後輪、折り扇、算盤など、物の形や動きで時刻を表す30台を収録しました。
+時計をデスクトップに置いている間の描画負荷を改善しました。旧版を終了して新しいZIPを展開すると、選んだ時計や配置を引き継いで使えます。
+
+- **分表示の時計12台**は、同じ時刻・同じ角度が続く間、描いた画面をそのまま表示します。分が変わると新しい時刻を描きます。
+- **パタパタ時計のFolio**は、分頭の0.48秒間にカードがめくれ、着地したところで描画を休みます。回転中や自動で揺れている間は、これら13台も角度に合わせて描画します。
+- 機械式時計の秒針や歯車は従来の頻度で動きます。全70台で、モデル、材質、反射、影の解像度、アンチエイリアスの設定を引き継ぎました。
+
+## 常駐時の負荷
+
+同じPCのWindows専用デスクトップで、旧版と新版の配布EXEを交互に起動して比較しました。320 DIP・表示倍率100%、GPUはGeForce RTX 5090、各状態は10秒間×2回の平均です。CPU時間はアプリが1秒間に使ったCPUの合計時間です。
+
+| 状態 | CPU 旧版 (ms/s) | CPU 新版 (ms/s) | GPU 旧版 (%) | GPU 新版 (%) |
+|---|---:|---:|---:|---:|
+| Aurel・通常 | 40.6 | 18.0 | 0.497 | 0.495 |
+| Segment・静止 | 60.1 | 0.8 | 0.417 | 0.000 |
+| Segment・ゆらぎ | 51.5 | 12.5 | 0.414 | 0.404 |
+| Aurel・ゆらぎ | 51.5 | 17.2 | 0.498 | 0.498 |
+| Aurel・右ドラッグ | 74.9 | 46.9 | 0.950 | 0.943 |
+| 非表示 | 0.8 | 0.8 | 0.000 | 0.000 |
+
+静止したSegmentの新版は、分の切り替わりを含まない区間の数値です。次の分や角度の変更時には、再び描画します。連続して動くAurelでは、CPU時間が通常表示で約56%、右ドラッグ中で約37%減りました。GPU使用率は旧版と同程度でした。
 
 ## 起動方法
 
-1. 配布ZIPをダウンロードして展開します。[DesktopWatchR-v1.0.0-Windows-x64.zip](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.0/DesktopWatchR-v1.0.0-Windows-x64.zip)
-2. 展開先の `DesktopWatchR.exe` を起動します。C++とDirect3D 11で動作し、.NETランタイムのインストールは不要です。
-3. 画面右上に現れた時計を右クリックし、「サムネイルから時計を選ぶ…」を開いて好きな時計を選びます。
+1. [Windows x64用ZIP](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.1/DesktopWatchR-v1.0.1-Windows-x64.zip)をダウンロードし、展開します。
+2. 展開したフォルダーの `DesktopWatchR.exe` を起動します。.NETを追加インストールする必要はありません。
+3. 時計を右クリックして「サムネイルから時計を選ぶ…」から切り替えられます。
 
-## 操作のポイント
-
-- 左ドラッグで移動、右ドラッグで回転します。メニューの「配置・サイズ・角度を調整」ではホイールで大きさも変えられます。
-- 時計の下にあるアプリを操作するときは「直接操作に Shift キーを使う」をオンにしてください。Shiftを押すと時計の直接操作に戻れます。
-- 「時計をゆっくり揺らす」で向きがゆるやかに変化します。通知領域の時計アイコンからは再表示や終了ができます。
-
-[新作30台の画像](https://github.com/mezon-web/DesktopWatchR-Releases/blob/main/images/Curiosities-30.png) · [全70台の画像](https://github.com/mezon-web/DesktopWatchR-Releases/blob/main/images/Collection-70.png) · [SHA256SUMS.txt](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.0/SHA256SUMS.txt)
+[全70台の画像](https://github.com/mezon-web/DesktopWatchR-Releases/blob/main/images/Collection-70.png) · [SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.1/SHA256SUMS.txt)
