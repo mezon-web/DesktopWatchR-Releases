@@ -24,7 +24,9 @@
 ## 起動方法
 
 1. [Windows x64用ZIP](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.1/DesktopWatchR-v1.0.1-Windows-x64.zip)をダウンロードし、展開します。
-2. 展開したフォルダーの `DesktopWatchR.exe` を起動します。.NETを追加インストールする必要はありません。
+2. `DesktopWatchR-v1.0.1-Windows-x64` フォルダーの中にある `DesktopWatchR.exe` を起動します。.NETを追加インストールする必要はありません。
 3. 時計を右クリックして「サムネイルから時計を選ぶ…」から切り替えられます。
+
+配布ZIPを版番号付きのフォルダーにまとめる形式へ更新しました。この更新に合わせてZIPのSHA-256も更新しています。
 
 [全70台の画像](https://github.com/mezon-web/DesktopWatchR-Releases/blob/main/images/Collection-70.png) · [SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.1/SHA256SUMS.txt)

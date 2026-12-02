@@ -8,7 +8,7 @@ Windowsのデスクトップに、好きな3D時計をひとつ浮かべてお�
 
 [SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.1/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
 
-ZIPを展開して `DesktopWatchR.exe` を起動してください。初回は画面右上にスケルトン機械式時計「Aurel」が現れます。C++とDirect3D 11で動くネイティブアプリで、.NETランタイムのインストールは不要です。時計のモデルと素材を内蔵し、オフラインで使えます。
+ZIPを展開し、`DesktopWatchR-v1.0.1-Windows-x64` フォルダーの中にある `DesktopWatchR.exe` を起動してください。初回は画面右上にスケルトン機械式時計「Aurel」が現れます。C++とDirect3D 11で動くネイティブアプリで、.NETランタイムのインストールは不要です。時計のモデルと素材を内蔵し、オフラインで使えます。
 
 ## 時計を選ぶ
 
