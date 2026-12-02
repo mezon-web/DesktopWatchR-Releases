@@ -4,11 +4,11 @@ Windowsのデスクトップに、好きな3D時計をひとつ浮かべてお�
 
 ## ダウンロード
 
-**[DesktopWatchR v1.0.1 をダウンロード（Windows x64・ZIP）](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.1/DesktopWatchR-v1.0.1-Windows-x64.zip)**
+**[DesktopWatchR v1.0.2 をダウンロード（Windows x64・ZIP）](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.2/DesktopWatchR-v1.0.2-Windows-x64.zip)**
 
-[SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.1/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
+[SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.0.2/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
 
-ZIPを展開し、`DesktopWatchR-v1.0.1-Windows-x64` フォルダーの中にある `DesktopWatchR.exe` を起動してください。初回は画面右上にスケルトン機械式時計「Aurel」が現れます。C++とDirect3D 11で動くネイティブアプリで、.NETランタイムのインストールは不要です。時計のモデルと素材を内蔵し、オフラインで使えます。
+ZIPを展開し、`DesktopWatchR-v1.0.2-Windows-x64` フォルダーの中にある `DesktopWatchR.exe` を起動してください。初回は画面右上にスケルトン機械式時計「Aurel」が現れます。C++とDirect3D 11で動くネイティブアプリで、.NETランタイムのインストールは不要です。時計のモデルと素材を内蔵し、オフラインで使えます。
 
 ## 時計を選ぶ
 
@@ -34,9 +34,11 @@ ZIPを展開し、`DesktopWatchR-v1.0.1-Windows-x64` フォルダーの中にあ
 |---|---|
 | 移動・回転 | 時計本体を左ドラッグで移動、右ドラッグで回転します。初期設定ではShiftキーを使わずに操作できます。 |
 | 時計越しに作業する | 「直接操作に Shift キーを使う」をオンにします。通常は時計をクリックやスクロールが通り抜け、Shiftを押す間だけ時計本体を操作できます。 |
-| 大きさを変える | 「配置・サイズ・角度を調整」を選び、時計の上でホイールを回します。Enterで確定、Escで取り消します。 |
+| 大きさを変える | 時計本体の上で **Ctrl＋ホイール** を回すと、時計ごとにサイズを保存します。Shift必須の設定では **Ctrl＋Shift＋ホイール** です。「配置・サイズ・角度を調整」の中では、ホイールで拡縮、Enterで確定、Escで取り消しができます。 |
 | ゆっくり揺らす | 「時計をゆっくり揺らす」をオンにします。設定した角度を中心に、左右と上下にゆっくり向きが変わります。 |
 | 一時的に隠す・終了する | 「非表示にする」で表示と描画を休止します。通知領域から「表示する」で再表示、「終了」で常駐を終了します。 |
+
+通常表示でホイールを使うには、Windowsの「ホバーしたときに非アクティブ ウィンドウをスクロールする」を有効にしてください。
 
 置き場所は全時計共通で、大きさと角度は時計ごとに保存されます。次の起動時には、選んだ時計と前回の配置が復元されます。
 
