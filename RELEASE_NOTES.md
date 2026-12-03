@@ -1,12 +1,7 @@
-# DesktopWatchR v1.2.3
+# DesktopWatchR v1.2.4
 
-100台の3D時計をすべて収録したWindows x64用の軽量版です。モデルを可逆圧縮し、選んだ時計だけをメモリ上で復元します。
+時計本体または通知領域の時計アイコンを右クリックし、「配置をリセット」を選ぶと、時計がメイン画面右上に戻ります。選択中の時計は320 DIPと初期角度に戻り、ほかの時計のサイズや角度は保持されます。配置調整中に試す場合はEnterで確定、Escで取り消せます。
 
-| ファイル | v1.2.2 | v1.2.3 | 削減率 |
-|---|---:|---:|---:|
-| 起動用EXE | 34.86 MiB | 13.56 MiB | 61.1% |
-| 配布ZIP | 30.07 MiB | 12.71 MiB | 57.7% |
+初回起動時に、`DesktopWatchR.exe` と同じフォルダーに `settings.json` を作成します。選んだ時計、画面上の位置、100台それぞれのサイズと角度、表示・Shift操作・ゆらぎの設定を保存します。
 
-配布用EXEから復元した全100台のモデル、テクスチャ、シェーダーがv1.2.2とバイト単位で一致することを確認しました。モデルと素材はすべてEXEに内蔵され、オフラインで使用できます。
-
-旧版を通知領域から終了し、ZIPを展開して `DesktopWatchR-v1.2.3-Windows-x64` フォルダー内の `DesktopWatchR.exe` を起動してください。選んでいた時計、配置、サイズ、角度を引き継ぎます。[Windows x64用ZIP](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.2.3/DesktopWatchR-v1.2.3-Windows-x64.zip) · [SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.2.3/SHA256SUMS.txt)
+v1.2.3以前から更新する場合は、通知領域から旧版を終了し、ZIPを書き込み可能なフォルダーに展開してEXEを起動してください。初回は初期設定のAurelが表示されます。以降、別の場所でも同じ設定を使うには、時計を終了してEXEと `settings.json` を一緒に移してください。
