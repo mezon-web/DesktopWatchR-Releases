@@ -2,15 +2,23 @@
 
 Windowsのデスクトップに、好きな3D時計をひとつ浮かべておけるアプリです。銀のケース越しに歯車が動く機械式時計、発光管のデジタル時計、車輪や風車で時刻を知らせる時計など、100種類から選べます。時計はほかのウィンドウの手前に表示され、Windowsのローカル時刻に合わせて動きます。
 
+開発・発行　Mezon-R　© 2026 Mezon-R
+
 ## ダウンロード
 
-**[DesktopWatchR v1.2.4 をダウンロード（Windows x64・ZIP、12.74 MiB）](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.2.4/DesktopWatchR-v1.2.4-Windows-x64.zip)**
+**[DesktopWatchR v1.2.5 をダウンロード（Windows x64・ZIP、12.75 MiB）](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.2.5/DesktopWatchR-v1.2.5-Windows-x64.zip)**
 
-[SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.2.4/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
+[SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v1.2.5/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
 
-ZIPを展開し、`DesktopWatchR-v1.2.4-Windows-x64` フォルダーの中にある `DesktopWatchR.exe` を起動してください。初回は画面右上にスケルトン機械式時計「Aurel」が現れます。C++とDirect3D 11で動くネイティブアプリで、.NETランタイムのインストールは不要です。時計のモデルと素材を内蔵し、オフラインで使えます。
+ZIPを展開し、`DesktopWatchR-v1.2.5-Windows-x64` フォルダーの中にある `DesktopWatchR.exe` を起動してください。初回は画面右上にスケルトン機械式時計「Aurel」が現れます。C++とDirect3D 11で動くネイティブアプリで、.NETランタイムのインストールは不要です。時計のモデルと素材を内蔵し、オフラインで使えます。
 
 v1.2.4から、起動したEXEと同じフォルダーに `settings.json` が作成されます。v1.2.3以前からの初回更新時は初期設定で起動します。
+
+## ヘルプとアプリ情報
+
+時計本体を右クリックして「ヘルプ」を選ぶと、移動・回転・拡縮などの操作を一覧で確認できます。表が収まらない場合はホイールや上下キーでスクロールできます。「このアプリについて」ではバージョンとクレジットを確認できます。
+
+時計を非表示にしているときも、通知領域の時計アイコンから両画面を開けます。「閉じる」または Esc で閉じます。
 
 ## 時計を選ぶ
 
