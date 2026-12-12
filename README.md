@@ -2,17 +2,19 @@
 
 Windowsのデスクトップに好きな3D時計をひとつ置けます。動く歯車を眺められる機械式時計、数字がめくれる反転式時計、惑星の位置で時刻を示す天文時計など、20テーマ・全300台から選べます。時計はほかのウィンドウの手前に表示され、Windowsのローカル時刻に合わせて動きます。
 
-**[DesktopWatchR v2.0.0 をダウンロード（Windows x64・ZIP、56.27 MiB）](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.0/DesktopWatchR-v2.0.0-Windows-x64.zip)**
+**[DesktopWatchR v2.0.1 をダウンロード（Windows x64・ZIP、56.26 MiB）](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.1/DesktopWatchR-v2.0.1-Windows-x64.zip)**
 
-[SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.0/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
+[SHA-256 チェックサム](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.1/SHA256SUMS.txt) · [リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases) · [変更履歴](CHANGELOG.md)
 
 ![Vesper と6台の時計](images/DesktopWatchR-v2.png)
 
 ## 起動と更新
 
-ZIPを展開し、`DesktopWatchR-v2.0.0-Windows-x64` フォルダー内の `DesktopWatchR.exe` を起動してください。初回は画面右上に「Vesper」が現れます。Windows x64 と Direct3D 11 に対応しています。時計のモデルと素材はEXEに内蔵しており、オフラインで使えます。
+ZIPを展開し、`DesktopWatchR-v2.0.1-Windows-x64` フォルダー内の `DesktopWatchR.exe` を起動してください。初回は画面右上に「Vesper」が現れます。Windows x64 と Direct3D 11 に対応しています。時計のモデルと素材はEXEに内蔵しており、オフラインで使えます。
 
-v1.2.4以降から更新するときは、通知領域の時計アイコンから旧版を終了し、旧版の `settings.json` を新しい `DesktopWatchR.exe` と同じフォルダーにコピーしてください。時計の順序が変わっても、選択中の時計や保存した大きさ・角度を引き継げます。v1.2.3以前からの初回更新時は初期設定で起動します。
+時計の選択・配置・大きさ・角度などの設定を、`DesktopWatchR.exe` と同じフォルダーの `UserData\settings.json` に保存します。
+
+**旧版からの更新時は初期設定で起動します。** 旧設定ファイルは読み込まず、そのまま残します。 今後、この版の設定を引き継ぐには、通知領域から時計を終了し、`UserData` フォルダーごと新しい EXE の隣へコピーしてください。
 
 ## 時計を選ぶ
 
@@ -61,7 +63,7 @@ v1.2.4以降から更新するときは、通知領域の時計アイコンか�
 
 置き場所は全時計共通で、大きさと角度は時計ごとに保存されます。次の起動時には、選んだ時計と前回の配置が復元されます。
 
-書き込み可能なフォルダーに展開してください。別の場所で同じ設定を使うには、通知領域から時計を終了し、`DesktopWatchR.exe` と `settings.json` を一緒に移します。
+書き込み可能なフォルダーに展開してください。
 
 ## ヘルプとアプリ情報
 
