@@ -1,10 +1,10 @@
-# DesktopWatchR
+# DesktopWatchR　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=RGVza3RvcFdhdGNoUg)</sup></sub>
 
 Windowsのデスクトップに好きな3D時計をひとつ置けます。動く歯車を眺められる機械式時計、数字がめくれる反転式時計、惑星の位置で時刻を示す天文時計など、20テーマ・全300台から選べます。時計はほかのウィンドウの手前に表示され、Windowsのローカル時刻に合わせて動きます。
 
 **[本体をダウンロード](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.1/DesktopWatchR-v2.0.1-Windows-x64.zip)**　｜　v2.0.1・Windows x64・ZIP・約59.0 MB
 
-[全300台の一覧](images/Collection-300.png)　｜　[更新内容](https://github.com/mezon-web/DesktopWatchR-Releases/releases/tag/v2.0.1)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.1/SHA256SUMS.txt)
+<sup>[全300台の一覧](images/Collection-300.png)　｜　[更新内容](https://github.com/mezon-web/DesktopWatchR-Releases/releases/tag/v2.0.1)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.1/SHA256SUMS.txt)</sup>
 
 ![Vesper と6台の時計](images/DesktopWatchR-v2.png)
 
