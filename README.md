@@ -2,26 +2,30 @@
 
 Windowsのデスクトップに好きな3D時計をひとつ置けます。動く歯車を眺められる機械式時計、数字がめくれる反転式時計、惑星の位置で時刻を示す天文時計など、20テーマ・全300台から選べます。時計はほかのウィンドウの手前に表示され、Windowsのローカル時刻に合わせて動きます。
 
-**[本体をダウンロード](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.3/DesktopWatchR-v2.0.3-Windows-x64.zip)**　｜　v2.0.3・Windows x64・ZIP・約59.0 MB
+**[本体をダウンロード](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.4/DesktopWatchR-v2.0.4-Windows-x64.zip)**　｜　v2.0.4・Windows x64・ZIP・約59.0 MB
 
-<sup>[全300台の一覧](images/Collection-300.png)　｜　[更新内容](https://github.com/mezon-web/DesktopWatchR-Releases/releases/tag/v2.0.3)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.3/SHA256SUMS.txt)</sup>
+<sup>[全300台の一覧](images/Collection-300.png)　｜　[更新内容](https://github.com/mezon-web/DesktopWatchR-Releases/releases/tag/v2.0.4)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.4/SHA256SUMS.txt)</sup>
 
 ![Vesper と6台の時計](images/DesktopWatchR-v2.png)
 
 ## 起動と更新
 
-ZIPを展開し、`DesktopWatchR-v2.0.3-Windows-x64` フォルダー内の `DesktopWatchR.exe` を起動してください。初回は画面右上に「Vesper」が現れます。Windows x64 と Direct3D 11 に対応しています。時計のモデルと素材はEXEに内蔵しており、オフラインで使えます。
+ZIPを展開し、`DesktopWatchR-v2.0.4-Windows-x64` フォルダー内の `DesktopWatchR.exe` を起動してください。初回は画面右上に「Vesper」が現れます。Windows x64 と Direct3D 11 に対応しています。時計のモデルと素材はEXEに内蔵しており、オフラインで使えます。
 
 時計の設定は起動用EXEの隣の `UserData\settings.json` に保存します。
 
 - **v2.0.1以降からの更新**　通知領域から時計を終了し、旧版の `UserData` をフォルダーごと新しいEXEの隣にコピーしてから起動してください。
 - **v2.0.0以前からの更新**　旧保存先のデータはそのまま残ります。自動移行は行わず、初期状態で起動します。
 
-設定ファイルを開けない場合は、元の設定を守るため、その起動中は変更を保存しません。ほかのアプリでファイルを使用していないか確認し、時計を再起動してください。サイズや上下角が範囲外など、設定に不正な値がある場合は読み取れる値を引き継ぎ、次の保存時に元のファイルを `UserData` 内の `settings.json.bak` などに退避します。
+起動時に設定ファイルを開けない場合は、元の設定を守るため、その起動中は変更を保存しません。ファイルの使用状況を確認してから再起動してください。範囲外の値や未登録・重複した項目がある場合は、読み取れる設定を引き継ぎ、次の保存前に元のファイルを `UserData` 内の `settings.json.bak` などに退避します。
+
+起動後に設定を保存できなかったときは、自動で再試行します。警告が出たら、`UserData` に書き込めるか、ほかのアプリでファイルを開いていないか確認してください。
 
 ## 時計を選ぶ
 
-時計を右クリックし、「時計を選ぶ」を開きます。右上の一覧でテーマの先頭に移動し、使いたい時計をクリックしてください。キーボードでは F6 でテーマ一覧を開き、矢印キーで選んで Enter を押すと、そのテーマの先頭に移動します。使いたい時計を選んでもう一度 Enter を押すと時計が切り替わります。テーマ一覧で Esc を押すと元のテーマとタイルに戻り、もう一度 Esc を押すと時計の一覧を閉じます。
+時計を右クリックし、「時計を選ぶ」を開きます。右上の一覧でテーマの先頭に移動し、使いたい時計をクリックしてください。キーボードでは F6 でテーマ一覧を開き、矢印キーで選んで Enter を押すと、そのテーマの先頭に移動します。テーマ一覧で Esc を押すと元のテーマとタイルに戻り、もう一度 Esc を押すと時計の一覧を閉じます。
+
+時計の一覧では矢印キーで金色の枠を移し、Enter または Space で確定します。スクロールで枠が画面外にあるときは、最初の Enter または Space で枠を表示し、もう一度押すと確定します。余白をクリックすると選択を解除できます。
 
 **[全300台を一覧で見る](images/Collection-300.png)** · [20テーマの代表作を見る](images/Ateliers-20.png)
 
