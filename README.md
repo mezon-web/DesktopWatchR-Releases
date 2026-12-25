@@ -2,24 +2,26 @@
 
 Windowsのデスクトップに好きな3D時計をひとつ置けます。動く歯車を眺められる機械式時計、数字がめくれる反転式時計、惑星の位置で時刻を示す天文時計など、20テーマ・全300台から選べます。時計はほかのウィンドウの手前に表示され、Windowsのローカル時刻に合わせて動きます。
 
-**[本体をダウンロード](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.1/DesktopWatchR-v2.0.1-Windows-x64.zip)**　｜　v2.0.1・Windows x64・ZIP・約59.0 MB
+**[本体をダウンロード](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.2/DesktopWatchR-v2.0.2-Windows-x64.zip)**　｜　v2.0.2・Windows x64・ZIP・約59.0 MB
 
-<sup>[全300台の一覧](images/Collection-300.png)　｜　[更新内容](https://github.com/mezon-web/DesktopWatchR-Releases/releases/tag/v2.0.1)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.1/SHA256SUMS.txt)</sup>
+<sup>[全300台の一覧](images/Collection-300.png)　｜　[更新内容](https://github.com/mezon-web/DesktopWatchR-Releases/releases/tag/v2.0.2)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/DesktopWatchR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/DesktopWatchR-Releases/releases/download/v2.0.2/SHA256SUMS.txt)</sup>
 
 ![Vesper と6台の時計](images/DesktopWatchR-v2.png)
 
 ## 起動と更新
 
-ZIPを展開し、`DesktopWatchR-v2.0.1-Windows-x64` フォルダー内の `DesktopWatchR.exe` を起動してください。初回は画面右上に「Vesper」が現れます。Windows x64 と Direct3D 11 に対応しています。時計のモデルと素材はEXEに内蔵しており、オフラインで使えます。
+ZIPを展開し、`DesktopWatchR-v2.0.2-Windows-x64` フォルダー内の `DesktopWatchR.exe` を起動してください。初回は画面右上に「Vesper」が現れます。Windows x64 と Direct3D 11 に対応しています。時計のモデルと素材はEXEに内蔵しており、オフラインで使えます。
 
-v2.0.1から、時計の選択・配置・大きさ・角度などの設定を起動用EXEの隣の`UserData\settings.json`に保存します。
+時計の設定は起動用EXEの隣の `UserData\settings.json` に保存します。
 
+- **v2.0.1以降からの更新**　通知領域から時計を終了し、旧版の `UserData` をフォルダーごと新しいEXEの隣にコピーしてから起動してください。
 - **v2.0.0以前からの更新**　旧保存先のデータはそのまま残ります。自動移行は行わず、初期状態で起動します。
-- **v2.0.1から次の版への更新**　通知領域から時計を終了し、`UserData` をフォルダーごと新しいEXEの隣にコピーしてください。
+
+設定ファイルを開けない場合は、元の設定を守るため、その起動中は変更を保存しません。ほかのアプリでファイルを使用していないか確認し、時計を再起動してください。不正な設定値があった場合は読み取れる値を引き継ぎ、次の保存時に元のファイルを `UserData` 内の `settings.json.bak` などに退避します。
 
 ## 時計を選ぶ
 
-時計を右クリックし、「時計を選ぶ」を開きます。右上の一覧でテーマの先頭に移動し、使いたい時計をクリックしてください。キーボードでは F6 でテーマ一覧を開き、矢印キーで選んで Enter で適用します。Esc で時計の一覧を閉じます。
+時計を右クリックし、「時計を選ぶ」を開きます。右上の一覧でテーマの先頭に移動し、使いたい時計をクリックしてください。キーボードでは F6 でテーマ一覧を開き、矢印キーで選んで Enter で適用します。テーマ一覧で Esc を押すと元のタイルに戻り、もう一度 Esc を押すと時計の一覧を閉じます。
 
 **[全300台を一覧で見る](images/Collection-300.png)** · [20テーマの代表作を見る](images/Ateliers-20.png)
 
@@ -58,7 +60,7 @@ v2.0.1から、時計の選択・配置・大きさ・角度などの設定を�
 | 大きさを変える | 時計本体の上で **Ctrl＋ホイール** を回すと、時計ごとにサイズを保存します。Shift必須の設定では **Ctrl＋Shift＋ホイール** です。「配置・サイズ・角度を調整」の中では、ホイールで拡縮、Enterで確定、Escで取り消しができます。 |
 | 配置をリセット | 時計本体か通知領域のメニューで「配置をリセット」を選ぶと、メイン画面右上に戻り、選択中の時計が320 DIPと初期角度に戻ります。配置調整中はEnterで確定、Escで取り消せます。 |
 | ゆっくり揺らす | 「時計をゆっくり揺らす」をオンにします。設定した角度を中心に、左右と上下にゆっくり向きが変わります。 |
-| 一時的に隠す・終了する | 「非表示にする」で表示と描画を休止します。通知領域から「表示する」で再表示、「終了」で常駐を終了します。 |
+| 一時的に隠す・終了する | 「非表示にする」で表示と描画を休止します。通知領域から「表示する」で再表示、「終了」で常駐を終了します。調整中の配置は Enter で確定してから終了してください。未確定の調整は取り消されます。 |
 
 通常表示でホイールを使うには、Windowsの「ホバーしたときに非アクティブ ウィンドウをスクロールする」を有効にしてください。
 
@@ -74,7 +76,7 @@ v2.0.1から、時計の選択・配置・大きさ・角度などの設定を�
 
 ## クレジット
 
-開発・発行　Mezon-R　｜　© 2026 Mezon-R
+開発・発行　Mezon-R　｜　Created by Mezon-R　｜　© 2026 Mezon-R
 
 ---
 
